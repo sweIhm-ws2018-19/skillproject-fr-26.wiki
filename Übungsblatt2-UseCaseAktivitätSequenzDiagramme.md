@@ -11,6 +11,6 @@ text
 * # Aufgabe 6:
 text
 * # Aufgabe 7:
-text
+![Sequenzdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/UML/%C3%9Cbungsblatt2/Aufg7/aufgabe7.png?raw=true)
 * # Aufgabe 8:
 text
