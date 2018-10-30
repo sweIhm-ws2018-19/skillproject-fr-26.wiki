@@ -15,15 +15,15 @@ text
 * # Aufgabe 4:
 text
 * # Aufgabe 5:
-Es gibt spezielle Notationselemente für UML-Anwendungsfalldiagramme.
-Im Bild wurden folgende Notationselemente dargestellt:
-a) Akteur
-b) Abstrakter Akteur
-c) Systemgrenze
-d) Anwendungsfall
-e) Spezialisierung von Anwendungsfällen
-f) Erweiterungsbeziehung
-g) Enthältbeziehung
+Es gibt spezielle Notationselemente für UML-Anwendungsfalldiagramme. <br>
+Im Bild wurden folgende Notationselemente dargestellt:<br>
+a) Akteur<br>
+b) Abstrakter Akteur<br>
+c) Systemgrenze<br>
+d) Anwendungsfall<br>
+e) Spezialisierung von Anwendungsfällen<br>
+f) Erweiterungsbeziehung<br>
+g) Enthältbeziehung<br>
 ![Aufgabe 5: Notationselemente UML-Anwendungsfalldiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-26/master/UML/%C3%9Cbungsblatt2/Aufg5/Aufgabe05.PNG)
 * # Aufgabe 6:
 text
