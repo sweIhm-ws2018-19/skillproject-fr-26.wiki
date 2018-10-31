@@ -81,47 +81,35 @@ g) Enthältbeziehung
 # Aufgabe 6
 ### Aufgabenstellung
 Wir betrachten eine Software zur Unterstützung eines Online Shops. Gegeben sei folgender Anwendungsfall mit folgender Anwendungsfallbeschreibung:
-Name
-Auftrag ausführen
-Kurzbeschreibung
-Schritte, die in Software realisiert werden, wenn Waren an einen Kunden ausgeliefert werden.
-Akteure
-Kundensachbearbeiter
-Auslöser
-Bestellung des Kunden trifft ein
-Vorbedingungen
-Kunde hat Bestellung aufgegeben
-Eingehende Informationen
-Kundendaten, Artikelliste
-Ergebnisse
-Auftragsbestätigung an den Kunden
-Nachbedingungen
-Auftragszustand in Datenbank eingetragen
-Ablauf
-1 Kundendaten (Liefer- und Rechnungsanschrift, Bezahlinformation) aus Bestellung abrufen
-2 Artikelliste erfassen
-3 Verfügbarkeit jedes Artikels prüfen
-4 Auftragsbestätigung mit jeweiligem Lieferdatum an Kunden schicken
-5 Rechnung an Kunden schicken
-6 Kreditkarte belasten
-7 Packliste mit Adressaufkleber an Lager schicken
-8 Auftragszustand in Datenbank eintragen
-Erweiterungen
-1a Kundendaten in Datenbank aktualisieren
-2a Artikelliste in Kundendatenbank speichern
-Alternativen
-1a Neukunden in Datenbank erfassen
-Ansprechpartner
-…
-Risiko
-…
-Priorität
-…
-Aufwand
-…
-Änderungen
-…
-Erstellen Sie ein Aktivitätsdiagramm
+Name: Auftrag ausführen
+Kurzbeschreibung: Schritte, die in Software realisiert werden, wenn Waren an einen Kunden ausgeliefert werden.
+* Akteure: Kundensachbearbeiter
+* Auslöser: Bestellung des Kunden trifft ein
+* Vorbedingungen: Kunde hat Bestellung aufgegeben
+* Eingehende Informationen: Kundendaten, Artikelliste
+* Ergebnisse: Auftragsbestätigung an den Kunden
+* Nachbedingungen: Auftragszustand in Datenbank eingetragen
+* Ablauf:
+1. Kundendaten (Liefer- und Rechnungsanschrift, Bezahlinformation) aus Bestellung abrufen
+2. Artikelliste erfassen
+3. Verfügbarkeit jedes Artikels prüfen
+4. Auftragsbestätigung mit jeweiligem Lieferdatum an Kunden schicken
+5. Rechnung an Kunden schicken
+6. Kreditkarte belasten
+7. Packliste mit Adressaufkleber an Lager schicken
+8. Auftragszustand in Datenbank eintragen
+* Erweiterungen
+1. a) Kundendaten in Datenbank aktualisieren
+2. a) Artikelliste in Kundendatenbank speichern
+* Alternativen
+1. a) Neukunden in Datenbank erfassen
+* Ansprechpartner
+* Risiko
+* Priorität
+* Aufwand
+* Änderungen
+
+Erstellen Sie ein Aktivitätsdiagramm zur Darstellung des Ablaufs in dem oben beschriebenen Anwendungsfall.
 ### Lösung
 ![UML Aktivitäts Diagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/UML/%C3%9Cbungsblatt2/Aufg6/Aufg6_Aktivit%C3%A4tsdiagramm.png)
 # Aufgabe 7
