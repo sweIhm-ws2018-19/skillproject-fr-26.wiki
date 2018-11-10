@@ -12,11 +12,26 @@
 <li><a href="#aufgabe-5">Aufgabe 5</a></li>
 <li><a href="#aufgabe-6">Aufgabe 6</a></li>
 <li><a href="#aufgabe-7">Aufgabe 7</a></li>
-<li><a href="#aufgabe-8">Aufgabe 8</a></li>
-<li><a href="#aufgabe-9">Aufgabe 9</a></li>
+
 </ul>
 </td>
 </tr>
 </table>
 
 # Aufgabe 1
+# Aufgabe 2
+# Aufgabe 3
+# Aufgabe 4
+# Aufgabe 5
+kgldfhh
+hh
+h
+h
+h
+hh
+h
+h
+hh
+h
+h
+# Aufgabe 7
