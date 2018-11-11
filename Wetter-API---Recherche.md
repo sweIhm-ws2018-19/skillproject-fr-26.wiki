@@ -1,4 +1,4 @@
-Dienst: OpenWeatherMap  
+## OpenWeatherMap
 Adresse: https://openweathermap.org  
 Pricing: free (60 API Aufrufe pro Minute)  
 Features:
@@ -19,3 +19,6 @@ Probleme:
 **Aktuell:** Langweilig -> Drinnen/Draußen? -> Wie lange? -> ...  
 **Angepasst:** Langweilig -> Wie lange? -> Drinnen/Draußen? -> ...  
 Somit kann im Schritt "Wie lange?" geprüft werden, wie das wetter für diesen Zeitraum ist und kann dem entsprechend aussagen, ob es sinnvoll wäre etwas drinnen oder draußen zu machen.
+
+## HERE Weather
+tbd @hupling
