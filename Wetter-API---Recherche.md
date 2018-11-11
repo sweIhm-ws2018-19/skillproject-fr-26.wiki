@@ -11,6 +11,9 @@ https://api.openweathermap.org/data/2.5/weather?q=Munich&APPID=c5a122073fa1a5d29
 * Wettervorhersage für München (die nächsten 5 Tage in 3h Intervallen)  
 https://api.openweathermap.org/data/2.5/forecast?q=Munich&APPID=c5a122073fa1a5d290b62089e179531b
 
+Zu klären:
+* Soll das Wetter für den Großraum München bestimmt werden oder basierend auf dem Standort des Benutzers?
+
 Probleme:
 * Es könnte bei einer langen Aktivität, z.B. 6h, vorkommen, dass es aktuell nicht regnet, aber in 4h wiederum schon. Um Wetterdaten vernünftig mit einbeziehen zu können müsste die Eingabereihenfolge des Benutzers angepasst werden.   
 **Aktuell:** Langweilig -> Drinnen/Draußen? -> Wie lange? -> ...  
