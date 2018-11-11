@@ -1,4 +1,4 @@
-# Skill Name: MUCtivities
+**Skill Name: MUCtivities
 
 **Was ist das auslösende Problem?**<br>
 Alexa kann keine Vorschläge zu Aktivitäten in München interaktiv wiedergeben.
