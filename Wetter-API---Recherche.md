@@ -21,4 +21,5 @@ Probleme:
 Somit kann im Schritt "Wie lange?" geprüft werden, wie das wetter für diesen Zeitraum ist und kann dem entsprechend aussagen, ob es sinnvoll wäre etwas drinnen oder draußen zu machen.
 
 ## HERE Weather
-tbd @hupling
+[HERE Wetter REST](https://developer.here.com/api-explorer/rest/auto_weather)
+Kostenloser Account erforderlich. Verschiedene Einstellungsmöglichkeiten nach PLZ oder Ort
