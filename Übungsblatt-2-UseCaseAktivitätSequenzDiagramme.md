@@ -29,7 +29,7 @@ Eine einfache Kamera-App auf einem Smartphone hat folgende Funktionen:
 5. Fotoalbum ansehen
 Stellen Sie die Funktionalität dieser Kamera in Form eines UML-Anwendungsfall-diagramms dar.
 ### Lösung
-![Aufgabe 1: Anwendungsfalldiagramm Kamera-App](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-26/master/UML/%C3%9Cbungsblatt2/Aufg1/Aufgabe01.PNG)
+![Aufgabe 1: Anwendungsfalldiagramm Kamera-App](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-26/master/Praktikumsaufgaben/UML/%C3%9Cbungsblatt2/Aufg1/Aufgabe01.PNG)
 # Aufgabe 2
 ### Aufgabenstellung
 Zeichnen Sie die folgenden Notationselemente für UML-Aktivitätsdiagramme:
@@ -47,7 +47,7 @@ k) Partition
 l) Entscheidung und Zusammenführung
 Stellen Sie die Funktionalität dieser Kamera in Form eines UML-Anwendungsfall-diagramms dar.
 ### Lösung
-![UML_Aktivitätsdiagramm Notationselemente](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/UML/%C3%9Cbungsblatt2/Aufg2/Aufgabe2.png?raw=true)
+![UML_Aktivitätsdiagramm Notationselemente](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/Praktikumsaufgaben/UML/%C3%9Cbungsblatt2/Aufg2/Aufgabe2.png?raw=true)
 # Aufgabe 3
 ### Aufgabenstellung
 Modellieren Sie die folgenden Zusammenhänge in einem UML-Anwendungsfalldiagramm.
@@ -56,7 +56,7 @@ Mitfahrer können nach Mitfahrgelegenheiten suchen. Sowohl das Suchen als auch d
 Weitere Funktionen als hier beschrieben gibt es nicht. Das System ist ein sehr einfaches System. Fahrer und Mitfahrer können nicht über das hier beschriebene System kommunizieren. Die Kontaktaufnahme erfolgt außerhalb des Systems über Telefon oder Messaging Service. Auch die Bezahlung erfolgt außerhalb des Systems.
 Als Lösungshinweis ist das folgende unvollständige Anwendungsfalldiagramm gegeben. Vervollständigen Sie dieses Diagramm.
 ### Lösung
-![UML Use-Case-Diagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/UML/%C3%9Cbungsblatt2/Aufg3/Aufg3-export.png)
+![UML Use-Case-Diagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/Praktikumsaufgaben/UML/%C3%9Cbungsblatt2/Aufg3/Aufg3-export.png)
 # Aufgabe 4
 ### Aufgabenstellung
 Dieses Aktivitätsdiagramm zeigt die Aktivität Foto aufnehmen einer Digitalkamera-App.
@@ -65,7 +65,7 @@ Ergänzen Sie die Verwendung des Kamerablitzes in der Aktivität Foto aufnehmen.
 Blitzeinstellungen einlesen, Belichtung messen, Blitz zünden
 Bauen Sie diese Aktionen unter richtiger Verwendung von Entscheidungen, Zusammenführung und Synchronisation in den Ablauf der Aktivität Foto aufnehmen ein. Stellen Sie sicher, dass der Blitz gezündet wird, wenn die Blende geöffnet ist, sofern ein Blitz bei der Aufnahme des Bildes verwendet werden soll oder muss.
 ### Lösung
-![UML Aktivitäts Diagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/UML/%C3%9Cbungsblatt2/Aufg4/Aufg4_Fotos_aufnehmen_ActivityDiagramm.png)
+![UML Aktivitäts Diagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/Praktikumsaufgaben/UML/%C3%9Cbungsblatt2/Aufg4/Aufg4_Fotos_aufnehmen_ActivityDiagramm.png)
 # Aufgabe 5
 ### Aufgabenstellung
 Zeichnen Sie die folgenden Notationselemente für UML-Anwendungsfalldiagramme:
@@ -77,7 +77,7 @@ e) Spezialisierung von Anwendungsfällen
 f) Erweiterungsbeziehung
 g) Enthältbeziehung
 ### Lösung
-![Aufgabe 5: Notationselemente UML-Anwendungsfalldiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-26/master/UML/%C3%9Cbungsblatt2/Aufg5/Aufgabe05.PNG)
+![Aufgabe 5: Notationselemente UML-Anwendungsfalldiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-26/master/Praktikumsaufgaben/UML/%C3%9Cbungsblatt2/Aufg5/Aufgabe05.PNG)
 # Aufgabe 6
 ### Aufgabenstellung
 Wir betrachten eine Software zur Unterstützung eines Online Shops. Gegeben sei folgender Anwendungsfall mit folgender Anwendungsfallbeschreibung:
@@ -111,20 +111,20 @@ Kurzbeschreibung: Schritte, die in Software realisiert werden, wenn Waren an ein
 
 Erstellen Sie ein Aktivitätsdiagramm zur Darstellung des Ablaufs in dem oben beschriebenen Anwendungsfall.
 ### Lösung
-![UML Aktivitäts Diagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/UML/%C3%9Cbungsblatt2/Aufg6/Aufg6_Aktivit%C3%A4tsdiagramm.png)
+![UML Aktivitäts Diagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/Praktikumsaufgaben/UML/%C3%9Cbungsblatt2/Aufg6/Aufg6_Aktivit%C3%A4tsdiagramm.png)
 # Aufgabe 7
 ### Aufgabenstellung
 Zeichnen Sie zu diesem Sequenzdiagramm ein passendes Klassendiagramm. Tragen Sie in das Klassendiagramm nur die Informationen ein, die Sie aus diesem Sequenzdiagramm auslesen können.
 ### Lösung
-![Sequenzdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/UML/%C3%9Cbungsblatt2/Aufg7/aufgabe7.png?raw=true)
+![Sequenzdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/Praktikumsaufgaben/UML/%C3%9Cbungsblatt2/Aufg7/aufgabe7.png?raw=true)
 # Aufgabe 8
 ### Aufgabenstellung
 Gegeben ist das folgende Klassendiagramm, in dem dargestellt ist, dass Dokumente verschiedene Inhalte enthalten können: Text, Grafik und andere Dokumente. Grafiken können zusammengesetzt sein und andere Grafiken enthalten. Die „drucken()“-Operationen drucken jeweils den Inhalt des betreffenden Objekts sowie der enthaltenen Objekte, wozu jeweils deren „drucken()“-Operationen aufgerufen werden.
 Stellen Sie in einem Objektdiagramm ein Dokument (Dokument1) dar, das einen Text, ein weiteres Dokument (Dokument2) mit einem Text und eine zusammengesetzte Grafik enthält. Die zusammengesetzte Grafik besteht aus zwei einfachen Grafiken.
 ### Lösung
-![UML Objektdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/UML/%C3%9Cbungsblatt2/Aufg8/Aufg8-export.png)
+![UML Objektdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/Praktikumsaufgaben/UML/%C3%9Cbungsblatt2/Aufg8/Aufg8-export.png)
 # Aufgabe 9
 ### Aufgabenstellung
 Erstellen Sie ein Sequenzdiagramm für den Aufruf der Operation „drucken()“ von Dokument1 aus Aufgabe 8.
 ### Lösung
-![UML Sequenzdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/UML/%C3%9Cbungsblatt2/Aufg9/Aufg9-export.png)
+![UML Sequenzdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-26/blob/master/Praktikumsaufgaben/UML/%C3%9Cbungsblatt2/Aufg9/Aufg9-export.png)
